@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <span class="logo">🖥️</span>
+    <h1>PC配件比价</h1>
+  </div>
+  <div class="stat">
+    <span class="count" id="count">0</span>
+    <span class="label">已收集商品</span>
+  </div>
+  <div class="actions">
+    <button id="openDashboard" class="btn primary">📊 打开比价面板</button>
+    <button id="manualEntry" class="btn">✏️ 手动录入</button>
+    <button id="exportBtn" class="btn">📥 导出数据</button>
+    <button id="importBtn" class="btn">📤 导入数据</button>
+  </div>
+  <div class="footer">
+    <p>去京东/淘宝/拼多多商品页<br>点击「🔍 加入比价」按钮收集</p>
+  </div>
+  <script src="../lib/storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

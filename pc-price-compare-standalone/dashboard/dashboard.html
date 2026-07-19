@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PC配件比价面板</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header>
+    <h1>🖥️ PC配件比价</h1>
+    <div class="header-actions">
+      <button id="createGroup" class="btn primary">📁 新建比价组</button>
+      <button id="manualEntry" class="btn">✏️ 手动录入</button>
+      <button id="exportBtn" class="btn">📥 导出</button>
+      <button id="importBtn" class="btn">📤 导入</button>
+    </div>
+  </header>
+
+  <div class="notice">
+    ⚠️ 实际下单可能有额外优惠，请以结算页为准
+  </div>
+
+  <main>
+    <section id="groupsSection">
+      <h2>📊 比价组</h2>
+      <div id="groupsList">
+        <p class="empty">还没有比价组。在下方商品列表中选几个同类商品创建一个吧。</p>
+      </div>
+    </section>
+
+    <section id="productsSection">
+      <h2>📋 所有商品（<span id="productCount">0</span>）</h2>
+      <table id="productsTable">
+        <thead>
+          <tr>
+            <th>商品名称</th>
+            <th>平台</th>
+            <th>标价</th>
+            <th>优惠</th>
+            <th>到手价</th>
+            <th>价格趋势</th>
+            <th>比价组</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody id="productsBody">
+          <tr><td colspan="8" class="empty">暂无商品。去京东/淘宝/拼多多逛逛吧！</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="../lib/storage.js"></script>
+  <script src="../lib/calculator.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

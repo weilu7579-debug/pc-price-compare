@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "PC配件比价助手",
+  "version": "1.0.0",
+  "description": "京东、淘宝、拼多多电脑配件比价工具 — 一键抓取价格，智能比价",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://*.jd.com/*",
+    "https://*.taobao.com/*",
+    "https://*.pinduoduo.com/*",
+    "https://*.yangkeduo.com/*"
+  ],
+  "content_scripts": [{
+    "matches": [
+      "https://item.jd.com/*",
+      "https://*.taobao.com/item*",
+      "https://*.pinduoduo.com/goods*",
+      "https://*.yangkeduo.com/goods*"
+    ],
+    "js": [
+      "lib/calculator.js",
+      "lib/storage.js",
+      "lib/base-parser.js",
+      "lib/parser-registry.js",
+      "content/jd-parser.js",
+      "content/taobao-parser.js",
+      "content/pdd-parser.js",
+      "content/inject.js"
+    ],
+    "run_at": "document_idle"
+  }],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "PC配件比价"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
